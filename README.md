@@ -6,6 +6,12 @@
 
 GoldenBank nació como proyecto del curso de Desarrollo Web. Lo construí para poner en práctica la integración de un frontend con una API propia, persistencia en MySQL y servicios externos. La aplicación reúne funciones habituales de una banca digital dentro de un panel sencillo y adaptable a distintos tamaños de pantalla.
 
+## [🎥 Video de demostración](https://youtu.be/LQGZXkww7Ic)
+
+[![Ver la demostración de GoldenBank en YouTube](https://img.youtube.com/vi/LQGZXkww7Ic/hqdefault.jpg)](https://youtu.be/LQGZXkww7Ic)
+
+Haz clic en la miniatura para ver el recorrido por la aplicación.
+
 ## El proyecto
 
 Cuando la información de cuentas, movimientos y tasas de cambio vive en servicios separados, seguir la actividad financiera requiere cambiar constantemente de herramienta. GoldenBank propone un panel único para consultar saldos y movimientos, realizar transferencias entre cuentas y revisar tasas de cambio. También integra cotizaciones bursátiles como parte de la vista de mercado.
